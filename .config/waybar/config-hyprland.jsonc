@@ -45,7 +45,7 @@
     },
     "memory": {
         "interval": 5,
-        "format": " {used}GB / {total}GB",
+        "format": " {used:0.2f}GB / {total:0.2f}GB",
         "states": {
             "warning": 70,
             "critical": 90
